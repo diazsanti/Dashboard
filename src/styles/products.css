@@ -1,0 +1,131 @@
+/* src/styles/products.css */
+
+.products-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.btn-add {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #3b82f6; /* Azul moderno */
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background-color: #2563eb;
+}
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  overflow: hidden;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.products-table th {
+  background-color: #f8fafc;
+  padding: 16px;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.products-table td {
+  padding: 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* Badges de Stock */
+.stock-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background-color: #e2e8f0;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.stock-badge.low-stock {
+  background-color: #fef3c7;
+  color: #d97706; /* Naranja/Amarillo si queda poco */
+}
+
+.stock-badge.no-stock {
+  background-color: #fee2e2;
+  color: #dc2626; /* Rojo si es 0 */
+}
+
+/* Badges de Estado */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.inactive {
+  background-color: #f1f5f9;
+  color: #64748b;
+}
+
+/* Botones de acciones */
+.actions-cell {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-action {
+  background: none;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-action.edit {
+  color: #64748b;
+}
+.btn-action.edit:hover {
+  background-color: #f1f5f9;
+  color: #2563eb;
+}
+
+.btn-action.delete {
+  color: #64748b;
+}
+.btn-action.delete:hover {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
